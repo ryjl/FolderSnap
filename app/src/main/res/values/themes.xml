@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base starting theme for the activity. -->
+    <style name="Theme.FolderSnap.Starting" parent="android:Theme.DeviceDefault.NoActionBar">
+        <!-- Customize your theme here. -->
+        <item name="android:statusBarColor">?android:attr/colorBackground</item>
+        <item name="android:navigationBarColor">?android:attr/colorBackground</item>
+    </style>
+</resources>

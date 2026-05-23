@@ -1,0 +1,29 @@
+# Gradle files
+.gradle/
+build/
+**/build/
+
+# IDE / Editor files
+.idea/
+*.iml
+.DS_Store
+*.swp
+*~
+
+# Android build artifacts
+*.apk
+*.aar
+*.ap_
+
+# Local configuration
+local.properties
+
+# Log files
+*.log
+
+# Keystore / Secrets
+*.jks
+*.keystore
+
+# Gradle Wrapper jar is allowed
+!gradle-wrapper.jar
